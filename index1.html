@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact App</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+<body>
+    <div class="container mt-4">
+         <h1 class="text-center text-uppercase">GESTION CONTACT</h1>    
+         <div class="row">
+               <div class="col-md-4">
+                   <div class="card">
+                       <div class="card-header">AJOUT CONTACT</div>
+                        <div class="card-body">
+                            <form >
+                                <input type="hidden" class="form-control" id="id_contact" name="id_contact">
+                                <div class="form-group">
+                                    <label for="prenom">Prenom</label>
+                                    <input type="text" class="form-control" id="prenom" name="prenom">
+                                </div>
+                                <div class="form-group">
+                                    <label for="nom">Nom</label>
+                                    <input type="text" class="form-control" id="nom" name="Nom">
+                                </div>
+                                <div class="form-group">
+                                    <label for="Telephone">Telephone</label>
+                                    <input type="text" class="form-control" id="Telephone" name="Telephone">
+                                </div>
+                                <div class="mt-2">
+                                    <button type="button" class="btn btn-lg btn-success" id="btn-ajout">Ajouter</button>
+                                </div>
+
+                            </form>
+                        </div>
+                   </div>
+               </div>
+               <div class="col-md-8">
+                <input type="text" placeholder="RECHERCHER....." id="id_re">
+                   <div class="card">
+                    <div class="card-header">LISTE DES CONTACTS</div>
+                    <div class="card-body">
+                        <table class="table table-bordered table-hover">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>prenom</th>
+                                    <th>nom</th>
+                                    <th>Telephone</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="list-contact">
+                                
+                            </tbody>
+                        </table>
+                        <button type="button" class="btn btn-lg btn-success" id="id-suivant">liste Suivant</button>
+                        <button type="button " class="btn btn-lg btn-success" id="id-precedent">liste Precedent</button>
+                    </div>
+                   </div>
+               </div>
+        </div>
+    </div>
+    <script src="script1.js"></script>
+</body>
+</html>
