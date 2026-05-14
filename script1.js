@@ -50,7 +50,7 @@ function modifier(position){
 }
 function listerContact(cherche = ""){
     let debut =tabListe*5;
-    let fin =tabListe+5;
+    let fin =debut+5;
     let contacts=tabContact.slice(debut,fin);
     list.innerHTML="";
     contacts.forEach((element, index) => {
